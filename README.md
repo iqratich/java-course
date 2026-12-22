@@ -39,3 +39,4 @@
 | Задача | Папка | Статус |
 | --- | --- | --- |
 | 1. Человек | [src/lesson03/task1](src/lesson03/task1) | готово |
+| 2. Город | [src/lesson03/task2](src/lesson03/task2) | готово |
