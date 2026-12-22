@@ -49,3 +49,4 @@
 | --- | --- | --- |
 | 1. Максимум из трёх | [src/lesson04/task1](src/lesson04/task1) | готово |
 | 2. Минимум из пяти | [src/lesson04/task2](src/lesson04/task2) | готово |
+| 3. Среднее арифметическое | [src/lesson04/task3](src/lesson04/task3) | готово |
