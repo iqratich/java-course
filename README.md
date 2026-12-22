@@ -21,3 +21,4 @@
 | 7. Факториал | [src/lesson01/task7](src/lesson01/task7) | готово |
 | 8. Простые числа | [src/lesson01/task8](src/lesson01/task8) | готово |
 | 9. Сумма и среднее массива | [src/lesson01/task9](src/lesson01/task9) | готово |
+| 10. Число вхождений | [src/lesson01/task10](src/lesson01/task10) | готово |
