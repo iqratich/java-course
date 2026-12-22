@@ -52,3 +52,4 @@
 | 3. Среднее арифметическое | [src/lesson04/task3](src/lesson04/task3) | готово |
 | 4. Максимум массива | [src/lesson04/task4](src/lesson04/task4) | готово |
 | 5. Минимум массива | [src/lesson04/task5](src/lesson04/task5) | готово |
+| 6. Сортировка вставками | [src/lesson04/task6](src/lesson04/task6) | готово |
