@@ -51,3 +51,4 @@
 | 2. Минимум из пяти | [src/lesson04/task2](src/lesson04/task2) | готово |
 | 3. Среднее арифметическое | [src/lesson04/task3](src/lesson04/task3) | готово |
 | 4. Максимум массива | [src/lesson04/task4](src/lesson04/task4) | готово |
+| 5. Минимум массива | [src/lesson04/task5](src/lesson04/task5) | готово |
