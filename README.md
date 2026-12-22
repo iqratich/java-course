@@ -20,3 +20,4 @@
 | 6. Fizz Buzz | [src/lesson01/task6](src/lesson01/task6) | готово |
 | 7. Факториал | [src/lesson01/task7](src/lesson01/task7) | готово |
 | 8. Простые числа | [src/lesson01/task8](src/lesson01/task8) | готово |
+| 9. Сумма и среднее массива | [src/lesson01/task9](src/lesson01/task9) | готово |
