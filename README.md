@@ -19,3 +19,4 @@
 | 5. Счастливое число | [src/lesson01/task5](src/lesson01/task5) | готово |
 | 6. Fizz Buzz | [src/lesson01/task6](src/lesson01/task6) | готово |
 | 7. Факториал | [src/lesson01/task7](src/lesson01/task7) | готово |
+| 8. Простые числа | [src/lesson01/task8](src/lesson01/task8) | готово |
