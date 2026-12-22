@@ -16,3 +16,4 @@
 | 2. Арифметика двух чисел | [src/lesson01/task2](src/lesson01/task2) | готово |
 | 3. Разворот четырёхзначного числа | [src/lesson01/task3](src/lesson01/task3) | готово |
 | 4. Приветствие по времени суток | [src/lesson01/task4](src/lesson01/task4) | готово |
+| 5. Счастливое число | [src/lesson01/task5](src/lesson01/task5) | готово |
