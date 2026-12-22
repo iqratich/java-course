@@ -40,3 +40,4 @@
 | --- | --- | --- |
 | 1. Человек | [src/lesson03/task1](src/lesson03/task1) | готово |
 | 2. Город | [src/lesson03/task2](src/lesson03/task2) | готово |
+| 3. Страна | [src/lesson03/task3](src/lesson03/task3) | готово |
