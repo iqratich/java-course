@@ -32,3 +32,4 @@
 | Задача | Папка | Статус |
 | --- | --- | --- |
 | 1. Точка | [src/lesson02/task1](src/lesson02/task1) | готово |
+| 2. Банковский счёт | [src/lesson02/task2](src/lesson02/task2) | готово |
