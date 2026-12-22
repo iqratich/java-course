@@ -18,3 +18,4 @@
 | 4. Приветствие по времени суток | [src/lesson01/task4](src/lesson01/task4) | готово |
 | 5. Счастливое число | [src/lesson01/task5](src/lesson01/task5) | готово |
 | 6. Fizz Buzz | [src/lesson01/task6](src/lesson01/task6) | готово |
+| 7. Факториал | [src/lesson01/task7](src/lesson01/task7) | готово |
