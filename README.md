@@ -42,3 +42,9 @@
 | 2. Город | [src/lesson03/task2](src/lesson03/task2) | готово |
 | 3. Страна | [src/lesson03/task3](src/lesson03/task3) | готово |
 | 4. Дробь | [src/lesson03/task4](src/lesson03/task4) | готово |
+
+## Урок 4. Обобщённые методы
+
+| Задача | Папка | Статус |
+| --- | --- | --- |
+| 1. Максимум из трёх | [src/lesson04/task1](src/lesson04/task1) | готово |
