@@ -14,3 +14,4 @@
 | --- | --- | --- |
 | 1. Вывод на трёх строках | [src/lesson01/task1](src/lesson01/task1) | готово |
 | 2. Арифметика двух чисел | [src/lesson01/task2](src/lesson01/task2) | готово |
+| 3. Разворот четырёхзначного числа | [src/lesson01/task3](src/lesson01/task3) | готово |
