@@ -1,4 +1,5 @@
-package lesson06;
+package lesson06.task2;
+
 import lesson06.task1.Transfer;
 import lesson06.task1.Window;
 
@@ -10,11 +11,11 @@ import java.net.Socket;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-public class Server extends Window {
+public class Main extends Window {
     private final JList<String> files = new JList<>();
     private final JLabel status = new JLabel("Запуск…");
 
-    private Server() {
+    private Main() {
         super("Полученные изображения");
         setSize(440, 420);
         add(new JScrollPane(files));
@@ -69,7 +70,7 @@ public class Server extends Window {
 
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {
-            Server server = new Server();
+            Main server = new Main();
             server.setVisible(true);
             Thread.startVirtualThread(server::listen);
         });
