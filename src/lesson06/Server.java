@@ -1,4 +1,6 @@
 package lesson06;
+import lesson06.task1.Transfer;
+import lesson06.task1.Window;
 
 import javax.swing.*;
 import java.awt.BorderLayout;

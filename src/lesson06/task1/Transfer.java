@@ -1,4 +1,4 @@
-package lesson06;
+package lesson06.task1;
 
 import javax.imageio.ImageIO;
 import javax.imageio.ImageReader;
@@ -13,9 +13,9 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.UUID;
 
-class Transfer {
-    static final int PORT = 5050;
-    static final Path DIRECTORY = Path.of("images");
+public class Transfer {
+    public static final int PORT = 5050;
+    public static final Path DIRECTORY = Path.of("images");
     private static final long MAX_SIZE = 20 * 1024 * 1024;
 
     private static void checkSize(long size) throws IOException {
@@ -51,7 +51,7 @@ class Transfer {
         }
     }
 
-    static ImageIcon preview(Path file, int width, int height) throws IOException {
+    public static ImageIcon preview(Path file, int width, int height) throws IOException {
         BufferedImage image = read(file).image();
         double scale = Math.min((double) width / image.getWidth(), (double) height / image.getHeight());
         if (scale >= 1) return new ImageIcon(image);
@@ -59,7 +59,7 @@ class Transfer {
                 Math.max(1, (int) (image.getHeight() * scale)), Image.SCALE_SMOOTH));
     }
 
-    static String send(String host, Path file) throws IOException {
+    public static String send(String host, Path file) throws IOException {
         long size = Files.size(file);
         checkSize(size);
         try (Socket socket = new Socket(); InputStream data = Files.newInputStream(file)) {
@@ -96,7 +96,7 @@ class Transfer {
         }
     }
 
-    static void receive(Socket socket, Runnable refresh) throws IOException {
+    public static void receive(Socket socket, Runnable refresh) throws IOException {
         socket.setSoTimeout(30000);
         DataOutputStream reply = new DataOutputStream(socket.getOutputStream());
         Path saved;

@@ -1,18 +1,18 @@
-package lesson06;
+package lesson06.task1;
 
 import javax.swing.*;
 import javax.swing.filechooser.FileNameExtensionFilter;
 import java.awt.BorderLayout;
 import java.nio.file.Path;
 
-public class Client extends Window {
+public class Main extends Window {
     private final JButton choose = new JButton("Выбрать файл");
     private final JButton send = new JButton("Отправить");
     private final JLabel preview = new JLabel("Выберите изображение", SwingConstants.CENTER);
     private final JLabel status = new JLabel(" ");
     private Path selected;
 
-    private Client(String host) {
+    private Main(String host) {
         super("Отправка изображений — " + host);
         JPanel buttons = new JPanel();
         buttons.add(choose);
@@ -60,6 +60,6 @@ public class Client extends Window {
 
     public static void main(String[] args) {
         String host = args.length == 0 ? "localhost" : args[0];
-        SwingUtilities.invokeLater(() -> new Client(host).setVisible(true));
+        SwingUtilities.invokeLater(() -> new Main(host).setVisible(true));
     }
 }
